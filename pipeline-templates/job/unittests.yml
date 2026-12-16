@@ -1,7 +1,7 @@
 jobs:
 - job: UnitTests
   pool:
-    name: SLD BUILD Pool - CD
+    name: SLD BUILD Pool - CI
     workspace:
       clean: all
   
